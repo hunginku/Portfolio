@@ -273,6 +273,17 @@
     },
     {
       "id": "sengoku-kagura",
+      "resources": [
+    {
+      "label": "Open Sengoku Kagura Prototype",
+      "url": "https://hunginku.github.io/Sengoku-Kagura/"
+    },
+    {
+      "label": "Read the Rulebook (PDF · v0.9 Working Draft)",
+      "url": "assets/projects/sengoku-kagura/Sengoku_Kagura_Rulebook_v0.9.pdf"
+    }
+  ]
+
       "title": "Sengoku Kagura",
       "category": "ENTREPRENEURSHIP · GAME DESIGN",
       "year": "2026",

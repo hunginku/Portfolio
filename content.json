@@ -126,12 +126,6 @@
           "src": "assets/projects/ibm/process-book-pages/page-95.webp",
           "caption": "Closing strategic conclusion (process book, p. 95)."
         }
-      ],
-      "resources": [
-        {
-          "label": "Open the IBM Flourishing Business Canvas (FBC)",
-          "url": "https://hunginku.github.io/Flourishing-Business-Canvas/"
-        }
       ]
     },
     {
@@ -273,17 +267,6 @@
     },
     {
       "id": "sengoku-kagura",
-      "resources": [
-    {
-      "label": "Open Sengoku Kagura Prototype",
-      "url": "https://hunginku.github.io/Sengoku-Kagura/"
-    },
-    {
-      "label": "Read the Rulebook (PDF · v0.9 Working Draft)",
-      "url": "assets/projects/sengoku-kagura/Sengoku_Kagura_Rulebook_v0.9.pdf"
-    }
-  ]
-
       "title": "Sengoku Kagura",
       "category": "ENTREPRENEURSHIP · GAME DESIGN",
       "year": "2026",
@@ -396,6 +379,16 @@
         {
           "src": "assets/projects/sengoku-kagura/22-production-partners.webp",
           "caption": "Production and partnership slide identifying GotPrint, Vograce, Win Condition Games, and key manufacturing considerations."
+        }
+      ],
+      "resources": [
+        {
+          "label": "Open Sengoku Kagura Prototype",
+          "url": "https://hunginku.github.io/Sengoku-Kagura/"
+        },
+        {
+          "label": "Read the Rulebook (PDF · v0.9 Working Draft)",
+          "url": "assets/projects/sengoku-kagura/Sengoku_Kagura_Rulebook_v0.9.pdf"
         }
       ]
     },
@@ -699,20 +692,12 @@
       ],
       "resources": [
         {
-          "label": "Open the SDG Matrix — Live Interactive Tool",
-          "url": "https://hunginku.github.io/United-Nation-SDG-Matrix/"
-        },
-        {
-          "label": "Open the SDG Infographic — Live Interactive Tool",
-          "url": "https://hunginku.github.io/United-Nations-SDG-Infographic/"
-        },
-        {
-          "label": "Open the SDG Matrix — Local Offline Version",
-          "url": "assets/projects/un-systems/interaction-matrix-standalone.html"
-        },
-        {
-          "label": "Open the SDG Infographic — Local Offline Version",
+          "label": "Open the SDG 14 Interactive Systems Infographic",
           "url": "assets/projects/un-systems/sdg14-interactive-systems-infographic.html"
+        },
+        {
+          "label": "Open the Editable Agent Relationship Matrix",
+          "url": "assets/projects/un-systems/interaction-matrix-standalone.html"
         }
       ]
     },
